@@ -1,0 +1,16 @@
+wait 12
+click 640 400
+wait 6
+click 640 400
+wait 10
+shot signin.png
+click 573 580
+wait 3
+key S
+key a
+key m
+key return
+wait 2
+click 727 580
+wait 15
+shot intro.png
